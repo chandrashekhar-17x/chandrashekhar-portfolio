@@ -25,7 +25,7 @@ services:
 
   redis:
     # Rate limits, caches and the daily token budget counter.
-    image: redis:8.10-alpine
+    image: redis:8.12-alpine
     restart: unless-stopped
     command:
       [redis-server, --appendonly, 'yes', --maxmemory, 128mb, --maxmemory-policy, allkeys-lru]
