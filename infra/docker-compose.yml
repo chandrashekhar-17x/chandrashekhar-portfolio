@@ -6,7 +6,7 @@ name: portfolio
 services:
   db:
     # Postgres 17 + pgvector (same major version as Neon/Supabase).
-    image: pgvector/pgvector:0.8.7-pg17-bookworm
+    image: pgvector/pgvector:1.0.0-pg17-bookworm
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-portfolio}
